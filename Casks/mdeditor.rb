@@ -1,6 +1,6 @@
 cask "mdeditor" do
-  version "1.1.2"
-  sha256 "8aa84eb747c4f1c0cf9353a2b57fa1ba11ab4e752c96651c1d588caa9a27d5a8"
+  version "1.2.0"
+  sha256 "c14d06a55eb619af634d91efa3eba519ff3403c5414b717ce3f17178fa4a9c56"
 
   url "https://github.com/JYe16/mdeditor/releases/download/v#{version}/MDEditor-#{version}.dmg"
   name "MDEditor"
